@@ -12,4 +12,4 @@ Welcome to the Adafruit_BNO055 wiki!
 * [參考官方網頁](https://learn.adafruit.com/adafruit-bno055-absolute-orientation-sensor/processing-test)
 1. ~/Arduino/libraries/Adafruit_BNO055/OBJLoader 裡面的 OBJLoader.zip  解壓縮後放到 ~/sketchbook/libraries
 2. 下載 G4P GUI library for Processing https://sourceforge.net/projects/g4p/files/?source=navbar  解壓縮後放到 ~/sketchbook/libraries
-3. 執行 /home/joseph/Arduino/libraries/Adafruit_BNO055/examples/bunny/processing/cuberotate/cuberotate.pde
+3. 執行 ~/Arduino/libraries/Adafruit_BNO055/examples/bunny/processing/cuberotate/cuberotate.pde
